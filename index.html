@@ -104,32 +104,35 @@
   <!-- PRIVACY POLICY -->
   <section id="privacy" class="policy">
     <h2>Privacy Policy</h2>
-    <p class="effective">Effective date: 15 July 2026</p>
+    <p class="effective">Effective date: 19 December 2026</p>
 
     <p>This Privacy Policy explains how <strong>ALNA IT s. r. o.</strong> (“we”, “us”, the “data controller”) handles personal data in the <strong>Grimoire</strong> mobile application. We are based in the European Union and comply with the General Data Protection Regulation (GDPR).</p>
 
-    <h3>Privacy by default</h3>
-    <p>Grimoire works fully <strong>offline and anonymously by default</strong>. Until you choose to sign in, everything you enter stays in a local database <strong>on your device only</strong> and never leaves it. We do not receive it, and no account is required to use the app.</p>
+    <h3>Your collection and the cloud</h3>
+    <p>You can use Grimoire without an account. Your collection is always stored in a local database on your device, and the app works offline.</p>
+    <p>When your device is online, Grimoire also <strong>backs up your collection to the cloud automatically, even if you have not signed in</strong>. Until you sign in, the backup is linked to a random anonymous ID that the app creates. It does not include your name or email. If you create an account with email, the backup becomes part of that account. If you sign out, backups stop until you sign in again or choose to continue as a guest.</p>
 
     <h3>What data we collect</h3>
     <ul>
       <li><strong>Account email:</strong> only if you choose to sign in (via email or Google Sign-In), so we can sync and restore your collection.</li>
-      <li><strong>Content you create:</strong> deck titles, cover photos, notes, location, prices, wishlist entries, and similar details you add about your collection.</li>
+      <li><strong>Content you create:</strong> deck titles, cover photos, notes, location, prices, wishlist entries, families, tags, and similar details you add about your collection. It is backed up to the cloud as described above.</li>
+      <li><strong>Anonymous IDs:</strong> a random ID that links your cloud backup before you sign in, and a random purchase ID used to check whether Grimoire Pro is active.</li>
+      <li><strong>Technical data:</strong> like any online service, our providers process your IP address when the app connects to them, to deliver the service and keep it secure.</li>
     </ul>
     <p>We do not collect data for advertising, and we do not sell personal data.</p>
 
     <h3>How your data is stored</h3>
     <ul>
-      <li><strong>Locally (default):</strong> your collection is stored in an on-device SQLite database.</li>
-      <li><strong>In the cloud (only if you sign in):</strong> your data is synced to <strong>Supabase</strong> (Postgres for records and Supabase Storage for cover photos), so it is backed up and available across your devices.</li>
+      <li><strong>On your device:</strong> your collection is stored in an on-device SQLite database.</li>
+      <li><strong>In the cloud:</strong> when you are online, your collection is synced to <strong>Supabase</strong> (Postgres for records and Supabase Storage for cover photos), hosted in the EU (Frankfurt, Germany). Before you sign in, it is stored under an anonymous ID; after you sign in, under your account, so it is also available on your other devices.</li>
     </ul>
 
     <h3>Third-party services</h3>
-    <p>When you enable the relevant features, we rely on these processors:</p>
+    <p>We rely on these processors:</p>
     <ul>
-      <li><strong>Supabase:</strong> cloud storage, database, and authentication (used only when you sign in).</li>
+      <li><strong>Supabase:</strong> cloud backup and sync, database, storage, and authentication (including anonymous IDs).</li>
       <li><strong>Google:</strong> Google Sign-In (used only if you sign in with Google).</li>
-      <li><strong>RevenueCat:</strong> processing of in-app purchases and subscriptions (used only if you make a purchase).</li>
+      <li><strong>RevenueCat:</strong> processing of in-app purchases and checking whether Grimoire Pro is active (the app contacts it when it starts).</li>
     </ul>
     <p>Each provider processes data under its own privacy terms and appropriate safeguards.</p>
 
@@ -153,6 +156,7 @@
       <li>Tap <strong>Delete account</strong> and confirm.</li>
     </ol>
     <p>Alternatively, email us at <a href="mailto:grimoire476@gmail.com">grimoire476@gmail.com</a> from your account address and we will delete your account on your behalf.</p>
+    <p><strong>If you have not signed in:</strong> your anonymous cloud backup is kept until it is deleted. To delete it, create an account with email in <strong>Settings → Account</strong> (the backup becomes part of the account), then delete the account as described above. You can also email us and we will help. Deleting the app removes the data on your device, but not the cloud backup.</p>
     <p><strong>What is deleted:</strong> your account email, and all synced collection data — deck titles, cover photos, notes, locations, prices, wishlist entries — are permanently removed from our cloud database and storage (Supabase). Any data kept only on your device is also removed when you delete the app or clear its data.</p>
     <p><strong>Retention:</strong> deletion is immediate. Residual copies in encrypted cloud backups are purged within 30 days. We do not retain your personal data after deletion, except where required by law.</p>
     
@@ -176,6 +180,7 @@
 
   <footer>
     <div class="emblem-sm" aria-hidden="true">🌙</div>
+    <p><a href="terms.html">Terms of Service</a> · <a href="#privacy">Privacy Policy</a> · <a href="#support">Support</a></p>
     <p>© 2026 ALNA IT s. r. o. · Bratislava, Slovakia<br>All rights reserved.</p>
   </footer>
 
