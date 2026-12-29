@@ -71,6 +71,25 @@
 
   .policy p, .policy li{color:#DDD0B4}
   .effective{color:var(--muted);font-size:14px;margin-bottom:24px}
+
+  .stores{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:30px auto 0}
+  .store,.store:hover{border:1px solid #E7C878}
+  .store{
+    display:block;
+    width:210px;
+    padding:11px 18px 13px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#A87E2E,#F2DCA0 48%,#B98D3C);
+    color:#15110B;
+    font-size:22px;
+    font-weight:600;
+    line-height:1.2;
+    transition:filter .15s;
+  }
+  .store small{display:block;font-size:13px;font-weight:400}
+  .store:hover{filter:brightness(1.1)}
+  .store:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+  .stores-note{margin:16px 0 0;color:var(--muted);font-size:15px}
 </style>
 </head>
 <body>
@@ -80,6 +99,11 @@
     <span class="emblem" aria-hidden="true">🌙</span>
     <h1>Grimoire</h1>
     <p class="tagline">Your tarot &amp; oracle collection — catalogued, remembered, and kept close.</p>
+    <nav class="stores" aria-label="Download Grimoire">
+      <a class="store" href="https://apps.apple.com/app/grimoire-tarot-deck-tracker/id6852223987"><small>Download on the</small>App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.alnait.grimoire"><small>Get it on</small>Google Play</a>
+    </nav>
+    <p class="stores-note">Free up to 8 decks · one-time Pro unlock · no subscription</p>
     <div class="rule" role="presentation"></div>
   </header>
 
@@ -87,7 +111,7 @@
   <section id="about">
     <h2>About</h2>
     <p><strong>Grimoire</strong> is a mobile app for collectors of tarot and oracle decks. Photograph your covers, keep notes and prices, build a wishlist, track statistics, and sync your collection across devices, all in one quiet, considered place.</p>
-    <p>Grimoire is available on Android, with iOS to follow.</p>
+    <p>Grimoire is available for iPhone on the <a href="https://apps.apple.com/app/grimoire-tarot-deck-tracker/id6852223987">App Store</a> and for Android on <a href="https://play.google.com/store/apps/details?id=com.alnait.grimoire">Google Play</a>.</p>
     <p class="muted">Grimoire is developed and published by <strong>ALNA IT s. r. o.</strong>, an IT services company based in Bratislava, Slovakia.</p>
   </section>
 
